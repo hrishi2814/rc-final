@@ -17,16 +17,16 @@ export function Header() {
           </div>
 
           <div className="hidden md:flex items-center gap-8 font-body">
-            <a href="#home" className="text-foreground hover:text-primary transition-colors">
+            <a href="/" className="text-foreground hover:text-primary transition-colors">
               Home
             </a>
-            <a href="#products" className="text-foreground hover:text-primary transition-colors">
+            <a href="/products" className="text-foreground hover:text-primary transition-colors">
               Products
             </a>
-            <a href="#about" className="text-foreground hover:text-primary transition-colors">
+            <a href="/about" className="text-foreground hover:text-primary transition-colors">
               About Us
             </a>
-            <a href="#contact" className="text-foreground hover:text-primary transition-colors">
+            <a href="/contact" className="text-foreground hover:text-primary transition-colors">
               Contact
             </a>
           </div>

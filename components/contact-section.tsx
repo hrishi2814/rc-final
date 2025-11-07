@@ -11,7 +11,7 @@ export function ContactSection() {
         <div className="text-center mb-12">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-balance">Get In Touch</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Ready to experience the CleanPro difference? Contact us today for a custom quote or to learn more about our
+            Ready to experience the Rutuja Chemicals difference? Contact us today for a custom quote or to learn more about our
             products.
           </p>
         </div>
@@ -38,7 +38,7 @@ export function ContactSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-muted-foreground">info@cleanprosolutions.com</p>
+                <p className="text-muted-foreground">sales@rutujachemicals.com</p>
               </CardContent>
             </Card>
 

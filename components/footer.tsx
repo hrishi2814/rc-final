@@ -7,10 +7,10 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="bg-primary p-2 rounded-lg">
-                <Leaf className="h-6 w-6 text-primary-foreground" />
+              <div >
+                <img src="./logo.png" className="h-12 w-12"></img>
               </div>
-              <span className="text-xl font-bold">CleanPro Solutions</span>
+              <span className="text-xl font-bold">Rutuja Chemicals</span>
             </div>
             <p className="text-sm text-background/80 leading-relaxed">
               Professional cleaning solutions for a cleaner, brighter world.
@@ -56,16 +56,16 @@ export function Footer() {
                   Our Story
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a href="#" className="hover:text-background transition-colors">
                   Careers
                 </a>
-              </li>
-              <li>
+              </li> */}
+              {/* <li>
                 <a href="#" className="hover:text-background transition-colors">
                   News
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
 
@@ -73,23 +73,23 @@ export function Footer() {
             <h3 className="font-semibold mb-4">Support</h3>
             <ul className="space-y-2 text-sm text-background/80">
               <li>
-                <a href="#" className="hover:text-background transition-colors">
+                <a href="/contact" className="hover:text-background transition-colors">
                   Contact Us
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-background transition-colors">
+                <a href="/faq" className="hover:text-background transition-colors">
                   FAQ
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-background transition-colors">
+                <a href="/safetydata" className="hover:text-background transition-colors">
                   Safety Data
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-background transition-colors">
-                  Technical Support
+                <a href="/support" className="hover:text-background transition-colors">
+                  Support
                 </a>
               </li>
             </ul>
@@ -97,7 +97,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-background/20 mt-8 pt-8 text-center">
-          <p className="text-sm text-background/60">© 2024 CleanPro Solutions. All rights reserved.</p>
+          <p className="text-sm text-background/60">© 2025 Rutuja Chemicals. All rights reserved.</p>
         </div>
       </div>
     </footer>

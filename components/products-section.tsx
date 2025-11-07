@@ -6,7 +6,7 @@ import { Droplets, Home, Building, Leaf } from "lucide-react"
 const products = [
   {
     id: 1,
-    name: "EcoClean All-Purpose",
+    name: "Mr.Fresh All-Purpose",
     description: "Powerful all-purpose cleaner that's safe for your family and the environment.",
     category: "Home",
     features: ["Eco-Friendly", "Non-Toxic", "Multi-Surface"],
@@ -24,7 +24,7 @@ const products = [
   },
   {
     id: 3,
-    name: "Natural Glass Cleaner",
+    name: "Mr.Fresh Detergent Powder",
     description: "Streak-free glass cleaner made with natural ingredients.",
     category: "Home",
     features: ["Streak-Free", "Natural", "Ammonia-Free"],
@@ -33,7 +33,7 @@ const products = [
   },
   {
     id: 4,
-    name: "Eco Floor Care System",
+    name: "Mr.Fresh Dishwash Gel",
     description: "Complete floor care solution for all floor types with plant-based formula.",
     category: "Home",
     features: ["Plant-Based", "All Floors", "Long-Lasting"],
@@ -86,8 +86,13 @@ export function ProductsSection() {
                   </Button>
                 </CardContent>
               </Card>
+              
             )
           })}
+        </div>
+
+        <div className="flex justify-center mt-8">
+          <Button >View All Products</Button>
         </div>
       </div>
     </section>
